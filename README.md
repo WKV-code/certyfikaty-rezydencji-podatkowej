@@ -26,7 +26,7 @@ Foldery najwyższego poziomu to lata (od 2026), a w nich podfoldery firm w
 konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 `emag-dante-international-sa`.
 
-## Spis treści — 2026 (22 certyfikaty, 21 podmiotów)
+## Spis treści — 2026 (28 certyfikatów, 27 podmiotów)
 
 | Marka | Nazwa prawna | Kraj | Organ | Data wystawienia | Data ważności |
 |---|---|---|---|---|---|
@@ -34,22 +34,27 @@ konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 | Amazon | SASU Amazon Online France SAS | Francja | DGFiP | 12.01.2026 | 31.12.2026 |
 | Amazon | Amazon Online Germany GmbH | Niemcy | Finanzamt München | 29.01.2026 | 31.12.2026 |
 | bunny.net | BunnyWay, informacijske storitve d.o.o. | Słowenia | Finančna uprava RS | 05.02.2026 | 05.02.2027 |
-| Cloudflare | Cloudflare, Inc. | USA | IRS (Form 6166) | 23.03.2026 | 31.12.2026 |
+| Contentsquare | SAS Contentsquare | Francja | DGFiP | 20.01.2026 | 31.12.2026 |
+| eBay | eBay GmbH | Niemcy | Finanzamt Potsdam | 23.01.2026 | 23.01.2027 |
 | eMAG | Dante International SA | Rumunia | ANAF | 15.01.2026 | 31.12.2026 |
 | eMAG | eMAG Magyarország Kft. | Węgry | NAV | 13.01.2026 | 31.12.2026 |
 | Envato | Envato Pty Ltd | Australia | ATO | 03.07.2025 | 30.06.2026 |
 | Figma | Figma, Inc. | USA | IRS (Form 6166) | 09.02.2026 | 31.12.2026 |
+| Freepik | Freepik Company SLU | Hiszpania | AEAT | 07.01.2026 | 07.01.2027 |
 | Magnific (d. Freepik) | Magnific AI S.L.U. | Hiszpania | AEAT | 08.10.2026 | 08.10.2027 |
 | GitHub | GitHub, Inc. | USA | IRS (Form 6166) | 30.03.2026 | 31.12.2026 |
 | Google | Google Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
+| Intercom | Intercom R&D Unlimited Company | Irlandia | Irish Revenue | 14.01.2026 | 31.12.2026 |
 | LinkedIn | LinkedIn Ireland Unlimited Company | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
 | Meta | Meta Platforms Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
 | Pinterest | Pinterest Europe Limited | Irlandia | Irish Revenue | 02.01.2026 | 31.12.2026 |
 | Paddle | Paddle.Com Market Limited | Wielka Brytania | HMRC | 03.02.2026 | 03.02.2027 |
 | Product Hero | ProductHero B.V. | Holandia | Belastingdienst | 26.01.2026 | 31.12.2026 |
+| Shutterstock | Shutterstock Ireland Limited | Irlandia | Irish Revenue | 13.01.2026 | 31.12.2026 |
 | Trusted Shops | Trusted Shops SE | Niemcy | Finanzamt Köln-Nord | 17.09.2026 | 26.08.2027 |
 | TikTok | TikTok Information Technologies UK Limited | Wielka Brytania | HMRC | 01.01.2026 | 31.12.2026 |
 | Vercel | Vercel, Inc. | USA | IRS (Form 6166) | 13.04.2026 | 31.12.2026 |
+| Webflow | Webflow, Inc. | USA | IRS (Form 6166) | 23.03.2026 | 31.12.2026 |
 | X (Twitter) | X Internet Unlimited Company | Irlandia | Irish Revenue | 02.01.2026 | 31.12.2026 |
 | Zapier | Zapier, Inc. | USA | IRS (Form 6166) | 16.03.2026 | 31.12.2026 |
 
