@@ -26,7 +26,7 @@ Foldery najwyższego poziomu to lata (od 2026), a w nich podfoldery firm w
 konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 `emag-dante-international-sa`.
 
-## Spis treści — 2026 (17 certyfikatów, 16 podmiotów)
+## Spis treści — 2026 (19 certyfikatów, 18 podmiotów)
 
 | Marka | Nazwa prawna | Kraj | Organ | Data wystawienia | Data ważności |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@ konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 | Cloudflare | Cloudflare, Inc. | USA | IRS (Form 6166) | 23.03.2026 | 31.12.2026 |
 | eMAG | Dante International SA | Rumunia | ANAF | 15.01.2026 | 31.12.2026 |
 | eMAG | eMAG Magyarország Kft. | Węgry | NAV | 13.01.2026 | 31.12.2026 |
+| Envato | Envato Pty Ltd | Australia | ATO | 03.07.2025 | 30.06.2026 |
 | Magnific (d. Freepik) | Magnific AI S.L.U. | Hiszpania | AEAT | 08.10.2026 | 08.10.2027 |
 | GitHub | GitHub, Inc. | USA | IRS (Form 6166) | 30.03.2026 | 31.12.2026 |
 | Google | Google Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
@@ -46,6 +47,7 @@ konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 | Paddle | Paddle.Com Market Limited | Wielka Brytania | HMRC | 03.02.2026 | 03.02.2027 |
 | Product Hero | ProductHero B.V. | Holandia | Belastingdienst | 26.01.2026 | 31.12.2026 |
 | Trusted Shops | Trusted Shops SE | Niemcy | Finanzamt Köln-Nord | 17.09.2026 | 26.08.2027 |
+| TikTok | TikTok Information Technologies UK Limited | Wielka Brytania | HMRC | 01.01.2026 | 31.12.2026 |
 | X (Twitter) | X Internet Unlimited Company | Irlandia | Irish Revenue | 02.01.2026 | 31.12.2026 |
 
 Data ważności to koniec okresu, na który certyfikat został wystawiony (rok
