@@ -28,25 +28,30 @@ konwencji: marka handlowa + pełna nazwa prawna spółki, np.
 
 ## Spis treści — 2026 (17 certyfikatów, 16 podmiotów)
 
-| Marka | Nazwa prawna | Kraj | Organ | Data |
-|---|---|---|---|---|
-| Ahrefs | Ahrefs Pte. Ltd. | Singapur | IRAS | 03.01.2026 |
-| Amazon | SASU Amazon Online France SAS | Francja | DGFiP | 12.01.2026 |
-| Amazon | Amazon Online Germany GmbH | Niemcy | Finanzamt München | 29.01.2026 |
-| bunny.net | BunnyWay, informacijske storitve d.o.o. | Słowenia | Finančna uprava RS | 05.02.2026 |
-| Cloudflare | Cloudflare, Inc. | USA | IRS (Form 6166) | 23.03.2026 |
-| eMAG | Dante International SA | Rumunia | ANAF | 15.01.2026 |
-| eMAG | eMAG Magyarország Kft. | Węgry | NAV | 13.01.2026 |
-| Magnific (d. Freepik) | Magnific AI S.L.U. | Hiszpania | AEAT | 08.10.2026 |
-| GitHub | GitHub, Inc. | USA | IRS (Form 6166) | 30.03.2026 |
-| Google | Google Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 |
-| LinkedIn | LinkedIn Ireland Unlimited Company | Irlandia | Irish Revenue | 05.01.2026 |
-| Meta | Meta Platforms Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 |
-| Pinterest | Pinterest Europe Limited | Irlandia | Irish Revenue | 02.01.2026 |
-| Paddle | Paddle.Com Market Limited | Wielka Brytania | HMRC | 03.02.2026 |
-| Product Hero | ProductHero B.V. | Holandia | Belastingdienst | 26.01.2026 |
-| Trusted Shops | Trusted Shops SE | Niemcy | Finanzamt Köln-Nord | 17.09.2026 |
-| X (Twitter) | X Internet Unlimited Company | Irlandia | Irish Revenue | 02.01.2026 |
+| Marka | Nazwa prawna | Kraj | Organ | Data wystawienia | Data ważności |
+|---|---|---|---|---|---|
+| Ahrefs | Ahrefs Pte. Ltd. | Singapur | IRAS | 03.01.2026 | 31.12.2026 |
+| Amazon | SASU Amazon Online France SAS | Francja | DGFiP | 12.01.2026 | 31.12.2026 |
+| Amazon | Amazon Online Germany GmbH | Niemcy | Finanzamt München | 29.01.2026 | 31.12.2026 |
+| bunny.net | BunnyWay, informacijske storitve d.o.o. | Słowenia | Finančna uprava RS | 05.02.2026 | 05.02.2027 |
+| Cloudflare | Cloudflare, Inc. | USA | IRS (Form 6166) | 23.03.2026 | 31.12.2026 |
+| eMAG | Dante International SA | Rumunia | ANAF | 15.01.2026 | 31.12.2026 |
+| eMAG | eMAG Magyarország Kft. | Węgry | NAV | 13.01.2026 | 31.12.2026 |
+| Magnific (d. Freepik) | Magnific AI S.L.U. | Hiszpania | AEAT | 08.10.2026 | 08.10.2027 |
+| GitHub | GitHub, Inc. | USA | IRS (Form 6166) | 30.03.2026 | 31.12.2026 |
+| Google | Google Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
+| LinkedIn | LinkedIn Ireland Unlimited Company | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
+| Meta | Meta Platforms Ireland Limited | Irlandia | Irish Revenue | 05.01.2026 | 31.12.2026 |
+| Pinterest | Pinterest Europe Limited | Irlandia | Irish Revenue | 02.01.2026 | 31.12.2026 |
+| Paddle | Paddle.Com Market Limited | Wielka Brytania | HMRC | 03.02.2026 | 03.02.2027 |
+| Product Hero | ProductHero B.V. | Holandia | Belastingdienst | 26.01.2026 | 31.12.2026 |
+| Trusted Shops | Trusted Shops SE | Niemcy | Finanzamt Köln-Nord | 17.09.2026 | 26.08.2027 |
+| X (Twitter) | X Internet Unlimited Company | Irlandia | Irish Revenue | 02.01.2026 | 31.12.2026 |
+
+Data ważności to koniec okresu, na który certyfikat został wystawiony (rok
+kalendarzowy lub podatkowy). Gdy dokument nie wskazuje okresu, przyjęto
+12 miesięcy od daty wystawienia. Ostateczna ocena aktualności certyfikatu na
+moment wypłaty należy do płatnika (patrz Zastrzeżenia).
 
 Pełne metadane (numery referencyjne, identyfikatory podatkowe, okresy ważności,
 źródła): plik `certyfikaty.csv`.
